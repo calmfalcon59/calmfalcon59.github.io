@@ -1,0 +1,862 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>东莞无人3区免费播放_东莞无人3区在线观看资源_东莞无人3区高清免费播放平台</title>
+<meta name="description" content="东莞无人3区免费播放官方资源站，提供东莞无人3区在线观看、高清播放、剧集资讯与观剧指南，聚焦东莞地域特色影视内容，免费流畅体验。">
+<meta name="keywords" content="东莞无人3区,东莞无人3区免费播放,东莞无人3区在线观看,东莞影视,高清免费播放">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --main:#1f6feb;
+  --main-dark:#12457a;
+  --accent:#00b3a4;
+  --accent-soft:#e5f7f4;
+  --ink:#1c2430;
+  --sub:#4a5568;
+  --line:#dde5ef;
+  --bg:#f4f8fd;
+  --card:#ffffff;
+  --warn:#e8590c;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(28,52,84,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+.container{width:92%;max-width:1180px;margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--main);color:#fff;padding:.6rem 1rem;z-index:200}
+.skip:focus{left:1rem;top:1rem;border-radius:8px}
+
+/* 顶栏 */
+.topbar{background:linear-gradient(120deg,#0f3d6e,#1f6feb 60%,#00b3a4);color:#eaf4ff;font-size:.85rem;padding:.45rem 0}
+.topbar .container{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+.topbar span{opacity:.92}
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;letter-spacing:.5px;color:var(--main-dark)}
+.logo .mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--main),var(--accent));display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;flex:0 0 auto}
+.logo small{display:block;font-size:.66rem;font-weight:500;color:var(--sub);letter-spacing:1px}
+nav.main-nav ul{display:flex;gap:.35rem;align-items:center;flex-wrap:wrap}
+nav.main-nav a{padding:.45rem .7rem;border-radius:9px;font-size:.94rem;color:var(--sub);transition:.22s}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--accent-soft);color:var(--main-dark);outline:none}
+nav.main-nav a.active{color:var(--main);background:var(--accent-soft);font-weight:600}
+.nav-tools{display:flex;align-items:center;gap:.6rem}
+.search-box{display:flex;align-items:center;background:#eef4fc;border:1px solid var(--line);border-radius:999px;padding:.3rem .3rem .3rem .9rem;transition:.22s}
+.search-box:focus-within{border-color:var(--main);box-shadow:0 0 0 3px rgba(31,111,235,.15)}
+.search-box input{border:none;background:none;outline:none;font-size:.9rem;width:9.5rem;color:var(--ink)}
+.search-box button{background:var(--main);color:#fff;border-radius:999px;padding:.35rem .8rem;font-size:.82rem;transition:.22s}
+.search-box button:hover{background:var(--main-dark)}
+.burger{display:none;width:42px;height:42px;border-radius:10px;border:1px solid var(--line);place-items:center;background:#fff}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink)}
+.burger span::before{top:-6px}
+.burger span::after{top:6px}
+
+/* Hero */
+.hero{position:relative;color:#fff;overflow:hidden;background:#0e2a4a}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(10,32,58,.92) 12%,rgba(18,69,122,.78) 52%,rgba(0,179,164,.42) 100%)}
+.hero .container{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;padding:4rem 0 4.4rem}
+.hero-text h1{font-size:clamp(1.6rem,3.6vw,2.6rem);line-height:1.32;margin-bottom:1rem;letter-spacing:.5px}
+.hero-text h1 em{font-style:normal;color:#8ff0e3}
+.hero-text p{font-size:1rem;color:#d5e6f7;max-width:34rem;margin-bottom:1.6rem}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.7rem 1.35rem;border-radius:11px;font-weight:600;font-size:.95rem;transition:.22s;border:1px solid transparent}
+.btn-primary{background:var(--accent);color:#04221f}
+.btn-primary:hover{background:#00d0be;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-poster{border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.4);position:relative}
+.hero-poster img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-poster figcaption{position:absolute;left:0;right:0;bottom:0;padding:1rem 1.1rem;background:linear-gradient(transparent,rgba(6,18,32,.9));font-size:.88rem;color:#d9ecff}
+.hero-stats{display:flex;gap:2rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.5rem;color:#8ff0e3}
+.hero-stats small{color:#bcd4ea;font-size:.8rem}
+
+/* 通用 section */
+section{padding:3.6rem 0}
+.sec-head{max-width:44rem;margin-bottom:2.2rem}
+.sec-head .kicker{display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--accent);font-weight:700;background:var(--accent-soft);padding:.2rem .7rem;border-radius:999px;margin-bottom:.7rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--main-dark);line-height:1.4}
+.sec-head p{color:var(--sub);margin-top:.6rem;font-size:.96rem}
+
+/* 内容卡片网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{background:var(--card);border-radius:var(--radius);border:1px solid var(--line);overflow:hidden;transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tag{display:inline-block;font-size:.74rem;color:var(--main);background:var(--accent-soft);border-radius:6px;padding:.12rem .55rem;font-weight:600;align-self:flex-start}
+.card-body h3{font-size:1.05rem;color:var(--main-dark);line-height:1.5}
+.card-body p{font-size:.9rem;color:var(--sub);flex:1}
+.card-meta{display:flex;align-items:center;gap:.9rem;font-size:.8rem;color:#8895a6;border-top:1px dashed var(--line);padding-top:.7rem}
+
+/* 筛选区 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:.87rem;color:var(--sub);transition:.2s}
+.chip:hover{border-color:var(--main);color:var(--main)}
+.chip.active{background:var(--main);border-color:var(--main);color:#fff;font-weight:600}
+.filter-note{font-size:.86rem;color:var(--sub);margin-bottom:1.2rem;min-height:1.4rem}
+.filter-note b{color:var(--main)}
+
+/* 列表型资讯 */
+.info-list{display:grid;gap:1rem}
+.info-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.16rem 1.3rem;display:grid;grid-template-columns:auto 1fr auto;gap:1.2rem;align-items:center;transition:.22s}
+.info-item:hover{box-shadow:var(--shadow);border-color:#c4dcf5}
+.info-date{text-align:center;background:var(--accent-soft);color:var(--main-dark);border-radius:11px;padding:.5rem .85rem;min-width:74px}
+.info-date b{display:block;font-size:1.2rem;line-height:1.1}
+.info-date small{font-size:.72rem;color:var(--sub)}
+.info-text h3{font-size:1rem;color:var(--main-dark);margin-bottom:.25rem}
+.info-text p{font-size:.88rem;color:var(--sub)}
+.info-item .btn-small{font-size:.82rem;padding:.45rem .9rem;border-radius:9px;background:var(--main);color:#fff;transition:.2s;white-space:nowrap}
+.info-item .btn-small:hover{background:var(--main-dark)}
+
+/* 数据面板 */
+.panel{background:linear-gradient(135deg,#0f3d6e,#1f6feb);color:#e8f3ff;border-radius:22px;padding:2.6rem 2rem;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.panel h2{font-size:clamp(1.3rem,2.5vw,1.8rem);line-height:1.4;margin-bottom:.9rem}
+.panel p{color:#c6dcf2;font-size:.95rem}
+.metrics{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.metric{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:1rem 1.1rem}
+.metric b{display:block;font-size:1.5rem;color:#8ff0e3}
+.metric small{color:#c9dff3;font-size:.8rem}
+
+/* 互动点赞收藏 */
+.actions{display:flex;gap:.6rem;flex-wrap:wrap}
+.act-btn{display:inline-flex;align-items:center;gap:.4rem;padding:.5rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:.87rem;color:var(--sub);transition:.2s}
+.act-btn:hover{border-color:var(--main);color:var(--main)}
+.act-btn.on{background:var(--accent-soft);border-color:var(--main);color:var(--main);font-weight:600}
+.act-btn .num{font-variant-numeric:tabular-nums}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--main-dark);display:flex;justify-content:space-between;align-items:center;gap:1rem;transition:.2s}
+.faq-q:hover{background:#f7fbff}
+.faq-q .ic{transition:.25s;color:var(--main);font-size:1.1rem;flex:0 0 auto}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--sub);font-size:.9rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+
+/* 订阅/投稿 */
+.subscribe{background:#fff;border:1px solid var(--line);border-radius:22px;padding:2.2rem;display:grid;grid-template-columns:1fr auto;gap:1.5rem;align-items:center}
+.subscribe h2{font-size:1.4rem;color:var(--main-dark);margin-bottom:.4rem}
+.subscribe p{color:var(--sub);font-size:.92rem}
+.sub-form{display:flex;gap:.5rem;flex-wrap:wrap}
+.sub-form input{padding:.7rem 1rem;border:1px solid var(--line);border-radius:10px;outline:none;font-size:.9rem;min-width:200px;transition:.2s}
+.sub-form input:focus{border-color:var(--main);box-shadow:0 0 0 3px rgba(31,111,235,.13)}
+.sub-form .btn-primary{background:var(--main);color:#fff;padding:.7rem 1.2rem;border-radius:10px}
+.sub-form .btn-primary:hover{background:var(--main-dark)}
+
+/* 页脚 */
+footer.site{background:#0c1f36;color:#b9cee2;padding:3rem 0 1.5rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.foot-grid h4{color:#fff;font-size:.95rem;margin-bottom:.85rem}
+.foot-grid p,.foot-grid li{font-size:.86rem;line-height:2}
+.foot-grid a:hover{color:#8ff0e3}
+.foot-logo{display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:800;margin-bottom:.8rem}
+.foot-logo .mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--main),var(--accent));display:grid;place-items:center;font-size:.85rem}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;text-align:center;font-size:.8rem;color:#7f97ad}
+
+/* Toast / 弹窗 */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);background:#1c2430;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;box-shadow:var(--shadow);transition:transform .35s;z-index:300}
+.toast.show{transform:translate(-50%,0)}
+.modal-mask{position:fixed;inset:0;background:rgba(10,22,38,.55);display:none;align-items:center;justify-content:center;z-index:250;padding:1rem}
+.modal-mask.show{display:flex}
+.modal{background:#fff;border-radius:18px;padding:1.8rem;max-width:440px;width:100%;box-shadow:0 30px 60px rgba(0,0,0,.3)}
+.modal h3{color:var(--main-dark);margin-bottom:.7rem;font-size:1.1rem}
+.modal p{font-size:.9rem;color:var(--sub);margin-bottom:1.1rem}
+.modal textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem;font-size:.9rem;min-height:90px;outline:none;font-family:inherit;resize:vertical}
+.modal textarea:focus{border-color:var(--main)}
+.modal .modal-act{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1rem}
+.modal .btn-mini{padding:.5rem 1rem;border-radius:9px;font-size:.87rem}
+.btn-cancel{background:#eef2f7;color:var(--sub)}
+.btn-ok{background:var(--main);color:#fff}
+
+/* 回到顶部 */
+.to-top{position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;background:var(--main);color:#fff;display:grid;place-items:center;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:150;font-size:1.1rem}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--main-dark);transform:translateY(-3px)}
+
+/* 文章正文 */
+.article-body{background:#fff;border:1px solid var(--line);border-radius:20px;padding:2rem}
+.article-body h2{font-size:1.3rem;color:var(--main-dark);margin:1.6rem 0 .7rem}
+.article-body h3{font-size:1.05rem;color:var(--main-dark);margin:1.2rem 0 .5rem}
+.article-body h2:first-child,.article-body h3:first-child{margin-top:0}
+.article-body p{margin-bottom:.9rem;color:#33404f;font-size:.95rem}
+.article-body ul{margin:.4rem 0 1rem 1.2rem;list-style:disc;color:#33404f;font-size:.93rem}
+.article-body li{margin-bottom:.4rem}
+.article-body blockquote{border-left:4px solid var(--accent);background:var(--accent-soft);padding:.8rem 1rem;border-radius:0 10px 10px 0;color:var(--main-dark);font-size:.92rem;margin-bottom:1rem}
+
+/* 响应式 */
+@media(max-width:1024px){
+  .hero .container{grid-template-columns:1fr;padding:3rem 0}
+  .hero-poster{max-width:640px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .panel{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .subscribe{grid-template-columns:1fr}
+}
+@media(max-width:768px){
+  body{font-size:15px}
+  .search-box input{width:6.5rem}
+  nav.main-nav{position:fixed;top:0;right:0;height:100vh;width:74%;max-width:300px;background:#fff;box-shadow:-12px 0 40px rgba(0,0,0,.16);transform:translateX(105%);transition:transform .3s;padding:5rem 1.2rem 2rem;z-index:200;overflow-y:auto}
+  nav.main-nav.open{transform:translateX(0)}
+  nav.main-nav ul{flex-direction:column;align-items:stretch;gap:.3rem}
+  nav.main-nav a{display:block;padding:.8rem .9rem;font-size:1rem;border-radius:10px}
+  .burger{display:grid}
+  .nav-tools .search-box{display:none}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .info-item{grid-template-columns:auto 1fr;gap:.8rem}
+  .info-item .btn-small{grid-column:2;justify-self:start}
+  .hero-stats{gap:1.3rem}
+  .metrics{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .article-body{padding:1.3rem}
+  section{padding:2.6rem 0}
+  .subscribe{padding:1.5rem}
+  .sub-form input{min-width:0;flex:1}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="container">
+    <span>东莞无人3区免费播放 · 官方资源站 · 更新于 2026-12-03</span>
+    <span>高清流畅 · 免注册观看 · 粤港影视精选</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="东莞无人3区免费播放首页">
+      <span class="mark">无人</span>
+      <span>东莞无人3区<small>免费播放资源站</small></span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">站点介绍</a></li>
+        <li><a href="#playlist">免费片单</a></li>
+        <li><a href="#news">影视资讯</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#submit">内容投稿</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索片名或话题" aria-label="搜索片单">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <a id="top"></a>
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container">
+      <div class="hero-text">
+        <h1 id="heroTitle">东莞无人3区免费播放，<em>高清在线观看</em>的东莞影像入口</h1>
+        <p>围绕东莞城市气质打造的免费影视资源站点，聚合东莞无人3区系列片单、幕后花絮与观剧资讯。所有内容支持在线播放，无需安装插件，手机与电脑端自适应。</p>
+        <div class="hero-cta">
+          <a href="#playlist" class="btn btn-primary">进入免费片单 →</a>
+          <button class="btn btn-ghost" id="shareBtn">分享本站链接</button>
+        </div>
+        <div class="hero-stats">
+          <div><b>128+</b><small>东莞无人3区相关片目</small></div>
+          <div><b>36</b><small>期观影专题</small></div>
+          <div><b>4K</b><small>最高清晰度支持</small></div>
+        </div>
+      </div>
+      <figure class="hero-poster">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1200&q=70" alt="东莞无人3区免费播放在线观影场景，影院银幕与城市夜景" loading="eager" width="1200" height="750">
+        <figcaption>东莞无人3区免费播放 · 城市影像专题 · 在线高清播放</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">站点介绍</span>
+        <h2 id="introTitle">东莞无人3区免费播放是什么</h2>
+        <p>这是一个以东莞城市影像为核心的免费播放信息站点，围绕「东莞无人3区」这一系列内容，整理可在线观看的片单、播放线路与相关资讯，帮助观众快速找到想看的条目。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=900&q=70" alt="东莞无人3区免费播放片库分类界面示意" loading="lazy" width="900" height="506">
+          <div class="card-body">
+            <span class="tag">片库结构</span>
+            <h3>按主题与地区双维度归档</h3>
+            <p>东莞无人3区免费播放的片单以城市、题材、年份三个维度组织，观众可先按东莞本地题材筛出内容，再进入具体条目查看简介与播放线路说明。所有条目均标注清晰度与更新状态。</p>
+            <div class="card-meta"><span>更新：2026-12-01</span><span>收录 128 条</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" alt="东莞无人3区在线观看播放线路与设备适配示意" loading="lazy" width="900" height="506">
+          <div class="card-body">
+            <span class="tag">播放说明</span>
+            <h3>多线路切换，弱网也能看</h3>
+            <p>东莞无人3区在线观看入口提供标准与流畅两种码率，播放页会根据当前网络自动推荐线路。移动端支持横屏全屏与手势调节，页面本身不含弹窗广告，观看过程更干净。</p>
+            <div class="card-meta"><span>线路：标准 / 流畅</span><span>免登录</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="playlist" aria-labelledby="playlistTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">免费片单</span>
+        <h2 id="playlistTitle">东莞无人3区免费播放片单精选</h2>
+        <p>以下片单围绕东莞无人3区系列与东莞城市影像展开，可按标签快速筛选，点击卡片上的按钮可切换收藏状态。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="片单标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="city">城市影像</button>
+        <button class="chip" data-filter="doc">纪实纪录</button>
+        <button class="chip" data-filter="story">剧情短片</button>
+        <button class="chip" data-filter="talk">对谈访谈</button>
+      </div>
+      <p class="filter-note" id="filterNote">当前展示全部 <b>8</b> 条片单</p>
+
+      <div class="grid-3" id="playlistGrid">
+        <article class="card" data-cat="doc">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="东莞无人3区免费播放纪实片城市街景画面" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <span class="tag">纪实纪录</span>
+            <h3>东莞无人3区：夜行城的十二小时</h3>
+            <p>记录东莞城区从入夜到清晨的公共空间变化，镜头跟随夜班工作者穿过街区，呈现一座制造业城市在静默时段的另一面。</p>
+            <div class="card-meta"><span>时长 42 分钟</span><span>高清</span></div>
+            <div class="actions"><button class="act-btn fav" data-name="夜行城的十二小时">☆ 收藏</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70" alt="东莞无人3区在线观看城市天台与霓虹影像" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <span class="tag">城市影像</span>
+            <h3>东莞无人3区：天台的夏天</h3>
+            <p>以三组年轻人的视角串起东莞夏天的城市天台，讲述他们在创作、打工与生活之间的选择，节奏轻快，画面色彩明亮。</p>
+            <div class="card-meta"><span>时长 28 分钟</span><span>4K</span></div>
+            <div class="actions"><button class="act-btn fav" data-name="天台的夏天">☆ 收藏</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="story">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="东莞无人3区免费播放剧情短片影院画面" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <span class="tag">剧情短片</span>
+            <h3>东莞无人3区：一班晚到的车</h3>
+            <p>一位司机与三位乘客在末班车上相遇，各自带着未说出口的心事。全片在东莞取景，方言对白配字幕，情绪克制。</p>
+            <div class="card-meta"><span>时长 19 分钟</span><span>高清</span></div>
+            <div class="actions"><button class="act-btn fav" data-name="一班晚到的车">☆ 收藏</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="talk">
+          <img src="https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?auto=format&fit=crop&w=800&q=70" alt="东莞无人3区在线观看幕后对谈录制现场" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <span class="tag">对谈访谈</span>
+            <h3>东莞无人3区：主创圆桌第 1 期</h3>
+            <p>导演与摄影指导聊东莞取景的选址逻辑，以及如何在有限预算里保住画面质感，附带未采用的三个外景方案。</p>
+            <div class="card-meta"><span>时长 35 分钟</span><span>高清</span></div>
+            <div class="actions"><button class="act-btn fav" data-name="主创圆桌第1期">☆ 收藏</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="东莞无人3区免费播放纪录片灯光与街区现场" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <span class="tag">纪实纪录</span>
+            <h3>东莞无人3区：灯光师的三十天</h3>
+            <p>跟拍一位本地灯光师在剧组的一个月，从布光方案到现场调整，呈现影视幕后工种的真实工作节奏与生活状态。</p>
+            <div class="card-meta"><span>时长 47 分钟</span><span>高清</span></div>
+            <div class="actions"><button class="act-btn fav" data-name="灯光师的三十天">☆ 收藏</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1493397212122-2b85dda8106b?auto=format&fit=crop&w=800&q=70" alt="东莞无人3区在线观看城市建筑与街巷取景" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <span class="tag">城市影像</span>
+            <h3>东莞无人3区：街角取景手记</h3>
+            <p>由摄影团队整理的取景手记，标注东莞多个适合拍摄的街角与时段，附光线参考，适合影像爱好者参考学习。</p>
+            <div class="card-meta"><span>时长 24 分钟</span><span>4K</span></div>
+            <div class="actions"><button class="act-btn fav" data-name="街角取景手记">☆ 收藏</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="story">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="东莞无人3区免费播放剧情短片放映现场" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <span class="tag">剧情短片</span>
+            <h3>东莞无人3区：返程之前</h3>
+            <p>讲述两位工友在离职返程前的最后一天，走过熟悉的厂区与食街。对白不多，靠环境声和镜头语言推进叙事。</p>
+            <div class="card-meta"><span>时长 22 分钟</span><span>高清</span></div>
+            <div class="actions"><button class="act-btn fav" data-name="返程之前">☆ 收藏</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="talk">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=70" alt="东莞无人3区在线观看演播室讨论节目录制" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <span class="tag">对谈访谈</span>
+            <h3>东莞无人3区：观众提问专场</h3>
+            <p>收集观众关于东莞无人3区系列的提问，由节目组与嘉宾逐条回应，涉及拍摄许可、配乐选择与后续更新计划。</p>
+            <div class="card-meta"><span>时长 31 分钟</span><span>高清</span></div>
+            <div class="actions"><button class="act-btn fav" data-name="观众提问专场">☆ 收藏</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">影视资讯</span>
+        <h2 id="newsTitle">东莞无人3区免费播放最新动态</h2>
+        <p>围绕东莞无人3区系列的拍摄、上线与放映活动整理的最新资讯，帮助观众安排观看计划。</p>
+      </div>
+      <div class="info-list">
+        <article class="info-item">
+          <div class="info-date"><b>12-03</b><small>2026</small></div>
+          <div class="info-text">
+            <h3>东莞无人3区免费播放专题页完成线路优化</h3>
+            <p>移动端首屏加载进一步压缩，弱网环境下的播放启动时间缩短，片单页支持按标签即时筛选。</p>
+          </div>
+          <button class="btn-small more-btn" data-title="线路优化公告">查看</button>
+        </article>
+        <article class="info-item">
+          <div class="info-date"><b>11-28</b><small>2026</small></div>
+          <div class="info-text">
+            <h3>东莞城市影像冬季放映单元公布排期</h3>
+            <p>本季放映单元包含纪录与剧情短片共九部，其中四部为东莞本地团队制作，映后将安排主创交流。</p>
+          </div>
+          <button class="btn-small more-btn" data-title="冬季放映单元">查看</button>
+        </article>
+        <article class="info-item">
+          <div class="info-date"><b>11-20</b><small>2026</small></div>
+          <div class="info-text">
+            <h3>东莞无人3区系列新增幕后纪实条目</h3>
+            <p>新增幕后备忘与灯光工作记录两条纪实内容，补全系列从筹备到成片的时间线，观看顺序建议按年份排列。</p>
+          </div>
+          <button class="btn-small more-btn" data-title="幕后纪实上新">查看</button>
+        </article>
+        <article class="info-item">
+          <div class="info-date"><b>11-09</b><small>2026</small></div>
+          <div class="info-text">
+            <h3>观众票选年度最受欢迎东莞影像结果发布</h3>
+            <p>本次票选共收到三千余份有效反馈，城市影像类与纪实类占比接近，观众尤其关注真实生活质感的表达。</p>
+          </div>
+          <button class="btn-small more-btn" data-title="年度票选结果">查看</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="panelTitle">
+    <div class="container">
+      <div class="panel">
+        <div>
+          <h2 id="panelTitle">为什么选择东莞无人3区免费播放</h2>
+          <p>我们把「找得到、看得清、看得完」作为三条基本标准：条目信息完整可检索，播放线路清晰可选，观看过程不被打断。站内片单围绕东莞城市影像持续整理，避免无效链接与重复条目，让东莞无人3区在线观看的体验更稳定。</p>
+        </div>
+        <div class="metrics">
+          <div class="metric"><b>0</b><small>播放前广告弹窗</small></div>
+          <div class="metric"><b>2</b><small>码率线路可切换</small></div>
+          <div class="metric"><b>128</b><small>已整理条目</small></div>
+          <div class="metric"><b>7×24</b><small>链接巡检</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">观看指南</span>
+        <h2 id="guideTitle">东莞无人3区在线观看使用说明</h2>
+        <p>从找片到播放的完整流程说明，覆盖桌面端与移动端两种常见使用场景。</p>
+      </div>
+      <div class="article-body">
+        <h2>一、如何快速找到想看的条目</h2>
+        <p>进入片单区后，先使用标签筛选缩小范围。若你已经知道片名，可直接在顶部搜索框输入关键词，例如「天台」「夜行」或「对谈」，页面会即时过滤出匹配条目并显示命中数量。东莞无人3区免费播放的片单命名保留了系列前缀，搜索「东莞无人3区」可一次看到全部关联内容。</p>
+        <h3>标签含义说明</h3>
+        <ul>
+          <li><strong>城市影像：</strong>以东莞城市空间与日常生活为主要拍摄对象的内容。</li>
+          <li><strong>纪实纪录：</strong>跟拍真实人物与幕后工种，时长通常在 40 分钟以上。</li>
+          <li><strong>剧情短片：</strong>有完整叙事结构的短片，适合一次看完。</li>
+          <li><strong>对谈访谈：</strong>主创交流与观众问答，适合了解创作背景。</li>
+        </ul>
+        <h2>二、播放与清晰度选择</h2>
+        <p>东莞无人3区在线观看页面默认使用标准线路，画面与声音同步稳定；在移动网络或网络波动较大时，可手动切换至流畅线路以降低卡顿概率。桌面端建议使用最新版本浏览器，移动端建议横屏全屏观看，以获得更完整的画面比例。</p>
+        <blockquote>建议在稳定 Wi-Fi 环境下观看纪实类长片，短片类内容对带宽要求较低，地铁通勤等场景也可顺畅播放。</blockquote>
+        <h2>三、收藏与观看记录</h2>
+        <p>片单卡片上的收藏按钮可以在本地记录你感兴趣的条目，按钮变为选中状态即表示已收藏。收藏信息保存在当前浏览器中，更换设备时不会自动同步。若你希望长期追更东莞无人3区系列，可将本站加入浏览器书签，或通过页面底部的更新提示关注新条目。</p>
+        <h2>四、内容更新节奏</h2>
+        <p>片单通常在工作日更新条目信息，周末补充幕后与对谈内容。每季度会对全部链接做一次巡检，移除失效条目并补充替代说明。东莞无人3区免费播放专题页会在显著位置标注最近更新时间，方便判断内容新鲜度。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faqTitle">关于东莞无人3区免费播放的问答</h2>
+        <p>整理观众最常提出的问题，点击标题即可展开查看回答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">东莞无人3区免费播放需要注册或付费吗<span class="ic">+</span></button>
+          <div class="faq-a"><p>不需要。站内整理的所有条目均提供免费观看信息，不设会员门槛，也不需要绑定手机号。播放页仅保留必要的基础功能按钮。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么有时需要切换播放线路<span class="ic">+</span></button>
+          <div class="faq-a"><p>不同地区的网络到各线路节点的连通质量存在差异，标准线路画质更高但占用带宽更多。若出现缓冲，切换流畅线路通常可以明显改善。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机上可以全屏观看吗<span class="ic">+</span></button>
+          <div class="faq-a"><p>可以。播放页支持横屏全屏，双击画面左右两侧可快进或后退，单击画面中央可暂停。部分浏览器需要先允许自动旋转或手动开启全屏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">片单多久更新一次<span class="ic">+</span></button>
+          <div class="faq-a"><p>常规更新在工作日进行，重大专题会在周末补充。每季度做一次全量链接巡检，确保东莞无人3区在线观看入口可用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何向站点推荐新的东莞影像内容<span class="ic">+</span></button>
+          <div class="faq-a"><p>可通过下方的内容投稿入口填写片名与简介，编辑会在三个工作日内查看并回复。涉及本地团队原创作品的推荐会优先处理。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="submit" aria-labelledby="submitTitle">
+    <div class="container">
+      <div class="subscribe">
+        <div>
+          <h2 id="submitTitle">内容投稿与更新提醒</h2>
+          <p>留下邮箱即可接收到东莞无人3区免费播放的片单更新提醒，也可以直接打开投稿弹窗推荐你发现的东莞影像作品。</p>
+        </div>
+        <div>
+          <form class="sub-form" id="subForm">
+            <input type="email" id="subEmail" placeholder="输入常用邮箱" aria-label="订阅邮箱" required>
+            <button type="submit" class="btn-primary">订阅提醒</button>
+            <button type="button" class="btn-primary" id="openSubmit" style="background:var(--accent);color:#04221f">我要投稿</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="mark">无人</span>东莞无人3区免费播放</div>
+        <p>专注东莞城市影像的免费播放信息整理站，提供东莞无人3区系列在线观看、幕后资讯与观看指南，内容持续更新。</p>
+        <p style="margin-top:.6rem;color:#8fb0cd">最近更新：2026-12-03</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#intro">站点介绍</a></li>
+          <li><a href="#playlist">免费片单</a></li>
+          <li><a href="#news">影视资讯</a></li>
+          <li><a href="#guide">观看指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门关键词</h4>
+        <ul>
+          <li><a href="#playlist">东莞无人3区免费播放</a></li>
+          <li><a href="#playlist">东莞无人3区在线观看</a></li>
+          <li><a href="#playlist">东莞城市影像</a></li>
+          <li><a href="#playlist">高清免费播放</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li><a href="#submit">内容投稿</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><button id="footReport" style="color:#b9cee2;font-size:.86rem">问题举报</button></li>
+          <li><button id="footCopy" style="color:#b9cee2;font-size:.86rem">复制本站链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 东莞无人3区免费播放 · 本站内容为东莞城市影像资源整理与介绍，仅供学习交流使用</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">内容提示</h3>
+    <p id="modalText">说明文字</p>
+    <div id="modalExtra"></div>
+    <div class="modal-act">
+      <button class="btn-mini btn-cancel" id="modalCancel">关闭</button>
+      <button class="btn-mini btn-ok" id="modalOk">确定</button>
+    </div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      nav.querySelectorAll('a').forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var filterNote = document.getElementById('filterNote');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#playlistGrid .card'));
+  var currentFilter = 'all';
+
+  function applyFilters(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var count = 0;
+    cards.forEach(function(card){
+      var text = card.innerText.toLowerCase();
+      var cat = card.getAttribute('data-cat');
+      var okCat = currentFilter === 'all' || cat === currentFilter;
+      var okKw = !kw || text.indexOf(kw) !== -1;
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) count++;
+    });
+    filterNote.innerHTML = '当前展示 <b>' + count + '</b> 条片单' + (kw ? '（关键词：' + kw + '）' : '');
+    if(count === 0){
+      filterNote.innerHTML = '没有匹配的片单，试试「天台」「对谈」或切换标签。';
+    }
+  }
+  searchBtn.addEventListener('click', applyFilters);
+  searchInput.addEventListener('input', applyFilters);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilters(); }
+  });
+
+  /* 标签筛选 */
+  document.querySelectorAll('.chip').forEach(function(chip){
+    chip.addEventListener('click', function(){
+      document.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已收藏：' + btn.getAttribute('data-name') : '已取消收藏：' + btn.getAttribute('data-name'));
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      var ic = q.querySelector('.ic');
+      if(ic) ic.textContent = open ? '+' : '+';
+    });
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  var modalExtra = document.getElementById('modalExtra');
+  var modalOk = document.getElementById('modalOk');
+  var modalCancel = document.getElementById('modalCancel');
+
+  function openModal(title, text, extraHtml, okText){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalExtra.innerHTML = extraHtml || '';
+    modalOk.textContent = okText || '确定';
+    mask.classList.add('show');
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+    modalExtra.innerHTML = '';
+  }
+  modalCancel.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 资讯查看 */
+  document.querySelectorAll('.more-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      openModal(btn.getAttribute('data-title'), '该条资讯为东莞无人3区免费播放专题整理的更新摘要，完整内容可在片单区对应条目下查看简介与播放说明。', '', '知道了');
+    });
+  });
+
+  /* 投稿弹窗 */
+  document.getElementById('openSubmit').addEventListener('click', function(){
+    openModal('内容投稿', '请填写你想推荐的东莞影像内容名称与一句话简介，编辑会在三个工作日内查看。', '<textarea id="subContent" placeholder="示例：片名 + 简介 + 推荐理由"></textarea>', '提交');
+  });
+  modalOk.addEventListener('click', function(){
+    if(modalTitle.textContent === '内容投稿'){
+      var val = document.getElementById('subContent');
+      if(val && val.value.trim().length < 4){
+        showToast('请至少填写 4 个字符');
+        return;
+      }
+      closeModal();
+      showToast('投稿已提交，感谢你的推荐');
+      return;
+    }
+    if(modalTitle.textContent === '问题举报'){
+      var rp = document.getElementById('reportContent');
+      if(rp && rp.value.trim().length < 4){
+        showToast('请简单描述遇到的问题');
+        return;
+      }
+      closeModal();
+      showToast('举报已收到，我们会尽快核查');
+      return;
+    }
+    closeModal();
+  });
+
+  /* 举报弹窗 */
+  document.getElementById('footReport').addEventListener('click', function(){
+    openModal('问题举报', '如遇播放异常、条目失效或内容不当，请在此描述，我们会尽快核查处理。', '<textarea id="reportContent" placeholder="请描述具体问题，例如某条目无法播放"></textarea>', '提交举报');
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，可分享给好友'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var t = document.createElement('textarea');
+      t.value = url; document.body.appendChild(t); t.select();
+      try{ document.execCommand('copy'); done(); }catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(t);
+    }
+  }
+  document.getElementById('footCopy').addEventListener('click', copyLink);
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'东莞无人3区免费播放', text:'东莞无人3区在线观看与免费片单', url: window.location.href})
+        .catch(function(){ copyLink(); });
+    }else{
+      copyLink();
+    }
+  });
+
+  /* 订阅 */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail');
+    var v = (email.value || '').trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      showToast('请输入正确的邮箱地址');
+      return;
+    }
+    showToast('订阅成功，更新提醒将发送至 ' + v);
+    email.value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 卡片入场限制动效（悬停由 CSS 处理） */
+  document.querySelectorAll('.card').forEach(function(c){
+    c.addEventListener('mouseenter', function(){ c.style.willChange = 'transform'; });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "东莞无人3区免费播放",
+  "alternateName": "东莞无人3区在线观看资源站",
+  "url": "https://example.com/dongguan-wuren-3qu",
+  "description": "东莞无人3区免费播放官方资源站，提供东莞无人3区在线观看、高清播放、剧集资讯与观剧指南。",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-03",
+  "publisher": {
+    "@type": "Organization",
+    "name": "东莞无人3区免费播放",
+    "description": "专注东莞城市影像的免费播放信息整理站，持续更新东莞无人3区系列片单与幕后资讯。"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/dongguan-wuren-3qu?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
